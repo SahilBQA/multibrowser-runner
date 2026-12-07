@@ -9,8 +9,11 @@ A lightweight Python CLI utility built with **Selenium 4** that launches multipl
 
 Designed for **QA engineers, developers, and testers** who need to spin up parallel browser sessions quickly without manual setup or leftover background processes.
 
+[![Download Windows .exe](https://img.shields.io/badge/Download-Windows%20.exe%20(v1.0.0)-2EA44F?style=for-the-badge&logo=windows)](https://github.com/SahilBQA/multibrowser-runner/releases/latest)
 [![GitHub](https://img.shields.io/badge/GitHub-SahilBQA-181717?style=for-the-badge&logo=github)](https://github.com/SahilBQA)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sahil%20Bhatt-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sahilit/)
+
+> **No Python Required:** A ready-to-run Windows executable (`MultiBrowserRunner.exe`) is available for direct download on the **[Releases](https://github.com/SahilBQA/multibrowser-runner/releases/latest)** page. Just download and double-click to use.
 
 ---
 
@@ -20,7 +23,7 @@ Designed for **QA engineers, developers, and testers** who need to spin up paral
 - **Zero Driver Setup:** Uses Selenium 4's built-in Selenium Manager to handle ChromeDriver automatically.
 - **Smart Input Validation:** Rejects invalid counts, automatically adds `https://` when omitted, and warns before launching more than 10 instances to protect system memory.
 - **One-Key Clean Teardown:** Keeps all browsers open until you press **Enter** (or **Ctrl+C**), then gracefully terminates every window and WebDriver process.
-- **Standalone Windows Executable:** Run directly via `MultiBrowserRunner.exe` with no Python installation required.
+- **Standalone Windows Executable:** Download `MultiBrowserRunner.exe` directly from Releases and run it with no Python installation required.
 
 ---
 
@@ -39,10 +42,10 @@ Designed for **QA engineers, developers, and testers** who need to spin up paral
 
 ---
 
-## Option 1: Quick Start Using the `.exe` (No Python Required)
+## Option 1: Direct Download — Windows `.exe` (No Python Required)
 
-1. Open the **[Releases](https://github.com/SahilBQA/multibrowser-runner/releases)** page.
-2. Download `MultiBrowserRunner.exe` from the latest release.
+1. Go to the **[Latest Release](https://github.com/SahilBQA/multibrowser-runner/releases/latest)** page.
+2. Under **Assets**, click `MultiBrowserRunner.exe` to download it directly.
 3. Double-click `MultiBrowserRunner.exe` to launch the tool.
 4. Enter the number of browser instances and target URL when prompted.
 5. Press **Enter** in the terminal window whenever you are ready to close all browsers.
