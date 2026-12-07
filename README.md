@@ -17,6 +17,12 @@ Designed for **QA engineers, developers, and testers** who need to spin up paral
 
 ---
 
+## Demo
+
+![MultiBrowser Runner Demo](demo.gif)
+
+---
+
 ## Key Features
 
 - **Parallel Isolated Sessions:** Launch any number of independent Chrome windows pointed at your target URL.
@@ -126,6 +132,7 @@ All browsers closed.
 multibrowser-runner/
 ├── .gitignore
 ├── README.md
+├── demo.gif
 ├── requirements.txt
 └── multibrowser_runner.py
 ```
